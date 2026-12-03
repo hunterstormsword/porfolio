@@ -252,6 +252,59 @@ const projectData = {
             "<strong>Objective State Tracking:</strong> Spatial interaction sequence for arming and positioning bomb devices."
         ],
         retrospective: "Foundational prototype for Chrono Trace. If rebuilding today, I would introduce dynamic Inverse Kinematics (IK) and surface friction metrics to simulate rain on cold metal."
+    },
+    aerisdash: {
+        title: "Aeris – Industrial Energy Dashboard",
+        role: "UI/UX Designer | Concept SaaS Dashboard, Figma (2026)",
+        gallery: [
+            { type: 'image', src: 'assets/uiux/dashboard-1-overview.webp', alt: 'Plant overview: KPI cards, energy chart, active alerts and compressor table' },
+            { type: 'image', src: 'assets/uiux/dashboard-3-alerts.webp', alt: 'Alerts list' },
+            { type: 'image', src: 'assets/uiux/dashboard-2-compressor.webp', alt: 'Compressor diagnosis with AI suggested cause' },
+            { type: 'image', src: 'assets/uiux/dashboard-4-report.webp', alt: 'Energy savings report' }
+        ],
+        features: [
+            "<strong>Plant Manager Flow:</strong> Overview, then alerts, then compressor diagnosis, then a savings report: each screen answers the question the previous one raises.",
+            "<strong>Small Design System:</strong> Color tokens, status pills, KPI cards and table rows reused across all 4 desktop screens.",
+            "<strong>Dense Data, Clear Decisions:</strong> Machine readings are framed against targets, so the manager sees what is wrong and what it costs before reading any table.",
+            "<strong>Actionable Diagnosis:</strong> The compressor screen pairs the pressure trend with a likely cause and the next steps, one click away."
+        ],
+        retrospective: "Concept project for a compressed-air monitoring SaaS. The main lesson was cutting the data down to what drives a decision, then letting the status colors and KPI deltas carry the rest."
+    },
+    aerisalert: {
+        title: "Aeris – Technician Alert Flow (Mobile)",
+        role: "UI/UX Designer | iOS Task Flow, Figma (2026)",
+        gallery: [
+            { type: 'image', src: 'assets/uiux/alert-flow.webp', alt: 'The full five-screen flow' },
+            { type: 'image', src: 'assets/uiux/alert-1-push.webp', alt: 'Push notification on the lock screen' },
+            { type: 'image', src: 'assets/uiux/alert-2-detail.webp', alt: 'Alert detail' },
+            { type: 'image', src: 'assets/uiux/alert-3-suggested-fix.webp', alt: 'AI suggested fix with checklist' },
+            { type: 'image', src: 'assets/uiux/alert-4-in-progress.webp', alt: 'Fix in progress with photo log' },
+            { type: 'image', src: 'assets/uiux/alert-5-resolved.webp', alt: 'Success summary' }
+        ],
+        features: [
+            "<strong>Notification to Resolution:</strong> Five iOS screens take a technician from a push alert to a closed ticket: alert detail, suggested fix, fix in progress, success summary.",
+            "<strong>AI Suggested Fix:</strong> The likely cause and its confidence come first, followed by a short checklist the technician can tick off.",
+            "<strong>Photo Log:</strong> The in-progress screen tracks steps done and collects before and after photos plus a short note.",
+            "<strong>Built for the Factory Floor:</strong> Big tap targets, one primary action per screen, and a summary that shows time to resolve and energy saved."
+        ],
+        retrospective: "Companion flow to the Aeris dashboard. Designing for people standing next to a machine meant short, task based screens where the next action is always obvious."
+    },
+    xc3: {
+        title: "Xenoblade Chronicles 3 – UI Redesign (concept)",
+        role: "Game UI Designer | Unofficial Redesign, Figma (2026)",
+        gallery: [
+            { type: 'image', src: 'assets/uiux/xc3-battle-hud.webp', alt: 'Redesigned battle HUD' },
+            { type: 'image', src: 'assets/uiux/xc3-main-menu.webp', alt: 'Redesigned main menu' },
+            { type: 'image', src: 'assets/uiux/xc3-soul-tree.webp', alt: 'Redesigned Soul Tree' },
+            { type: 'image', src: 'assets/uiux/xc3-class-selection.webp', alt: 'Redesigned class selection' }
+        ],
+        features: [
+            "<strong>Same Art Direction:</strong> Kept the game's anime look (neon purple and red, diamond shapes, glow, italic type) so the redesign still feels like the game.",
+            "<strong>Battle HUD:</strong> The party HUD goes from 7 bars to 3 character cards.",
+            "<strong>Main Menu:</strong> 20 equal buttons become quick access tiles plus 3 clear groups.",
+            "<strong>Soul Tree &amp; Classes:</strong> Soul Tree nodes read by shape, not just color, and classes are grouped by role with a real stat comparison."
+        ],
+        retrospective: "A clarity pass on a game I love: fixing readability without losing its style. <br><em>Unofficial concept. Xenoblade Chronicles 3 © Nintendo / Monolith Soft.</em>"
     }
 };
 
