@@ -145,6 +145,31 @@ const projectData = {
         ],
         retrospective: "A solo vertical slice built to show game feel and technical art together. Locking the combat timings first and fitting animation, VFX and cut-ins to them kept every art pass from breaking the feel. Character models, melee animations and the village art are store packs; the shaders, VFX, tools, systems and level layout are my own."
     },
+    starfall: {
+        title: "Starfall Requiem",
+        role: "Solo Developer & Game Designer | Space Opera RPG, Unity 6 URP, PC (in development)",
+        gallery: [
+            { type: 'image', src: 'assets/starfall/deck-01-title.webp', alt: 'Pitch deck: title' },
+            { type: 'image', src: 'assets/starfall/deck-02-premise.webp', alt: 'Pitch deck: the premise' },
+            { type: 'image', src: 'assets/starfall/deck-03-pillars.webp', alt: 'Pitch deck: four pillars' },
+            { type: 'image', src: 'assets/starfall/deck-04-core-loop.webp', alt: 'Pitch deck: core loop' },
+            { type: 'image', src: 'assets/starfall/deck-05-press-turn.webp', alt: 'Pitch deck: Press Turn combat rules' },
+            { type: 'image', src: 'assets/starfall/deck-06-echoes.webp', alt: 'Pitch deck: Echoes as classes' },
+            { type: 'image', src: 'assets/starfall/deck-07-roster.webp', alt: 'Pitch deck: the hero roster' },
+            { type: 'image', src: 'assets/starfall/deck-08-the-look.webp', alt: 'Pitch deck: the look' }
+        ],
+        features: [
+            "<strong>Press Turn Combat:</strong> Every result costs turns. Weaknesses and crits cost half a turn, misses and nulls cost two, drains and repels end the phase, and enemies play by the same rules.",
+            "<strong>Echoes as Classes:</strong> Each class is a named dead hero with a title, skills and last words. Crew members are bound to one Echo, while the protagonist can channel them all.",
+            "<strong>Time Matters:</strong> A 60-day calendar with Day and Night slots. Each day you choose between vault expeditions, crew bonds and training before fixed-date boss vaults.",
+            "<strong>Style as a Mechanic:</strong> A realistic world under painted menus, with brush-stroke UI and loading screens disguised as story beats.",
+            "<strong>Built for Testing:</strong> The rules live in pure C# with EditMode tests, separate from presentation, so combat logic is verified before it gets cameras and VFX."
+        ],
+        links: [
+            { label: 'Pitch Deck (PDF)', href: 'assets/starfall/starfall-requiem-pitch-deck.pdf' }
+        ],
+        retrospective: "A solo, 12-month plan for a complete short RPG. Writing the pitch deck first locked the pillars and scope, so every milestone (combat core, look and feel, game structure, content) answers to the same four pillars."
+    },
     chrono: {
         title: "Chrono Trace",
         role: "Lead Designer & Product Manager | VR Parkour Prototype",
@@ -354,6 +379,12 @@ function openProjectModal(key) {
 
     let featuresHTML = data.features.map(f => `<li>${f}</li>`).join('');
 
+    let linksHTML = '';
+    if (data.links && data.links.length) {
+        linksHTML = `<div class="modal-links">${data.links.map(l =>
+            `<a class="btn-outline" href="${l.href}" target="_blank" rel="noopener">${l.label}</a>`).join('')}</div>`;
+    }
+
     modalBody.innerHTML = `
         <div class="modal-header">
             <h2>${data.title}</h2>
@@ -367,6 +398,7 @@ function openProjectModal(key) {
         <ul class="modal-list">
             ${featuresHTML}
         </ul>
+        ${linksHTML}
         <div class="retrospective-box">
             <strong>Retrospective & PM Scoping Takeaways:</strong>
             ${data.retrospective}
