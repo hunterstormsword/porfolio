@@ -785,6 +785,8 @@ a { color: inherit; }
     color: var(--text-muted);
 }
 
+.modal-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+
 .retrospective-box strong { color: var(--cyan); font-family: var(--font-mono); font-weight: 500; display: block; margin-bottom: 5px; }
 
 /* --- FOOTER --- */
